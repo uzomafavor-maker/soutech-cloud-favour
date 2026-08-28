@@ -1,0 +1,17 @@
+# Credentials — never commit these to a public repository
+*.json
+*.pem
+*.key
+*.p12
+.env
+.env.*
+credentials*
+service-account*
+client_secret*
+
+# Local noise
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+.ipynb_checkpoints/
